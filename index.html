@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung — convertX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #1D9E75;
+      --teal-light: #e6f5ef;
+      --teal-dark: #167a5a;
+      --coral: #D85A30;
+      --bg: #FAFBFC;
+      --surface: #FFFFFF;
+      --text: #1A1A2E;
+      --text-secondary: #5A5A72;
+      --text-muted: #8E8EA0;
+      --border: #E8E8EE;
+      --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --radius: 16px;
+      --max-w: 780px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1117;
+        --surface: #1A1C25;
+        --text: #E4E4ED;
+        --text-secondary: #A0A0B8;
+        --text-muted: #6E6E82;
+        --border: #2A2C38;
+        --teal-light: #132e24;
+      }
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      background: var(--teal);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: -0.5px;
+      flex-shrink: 0;
+    }
+
+    .header-text h1 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.3px;
+    }
+
+    .header-text span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .lang-switch {
+      margin-left: auto;
+      display: flex;
+      gap: 4px;
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      padding: 5px 14px;
+      border: none;
+      background: transparent;
+      border-radius: 6px;
+      font-family: var(--font);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--teal);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+
+    .lang-btn:hover:not(.active) {
+      color: var(--text-secondary);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 24px 120px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .meta-item strong {
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .summary {
+      background: var(--teal-light);
+      border-left: 3px solid var(--teal);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 20px 24px;
+      margin-bottom: 48px;
+    }
+
+    .summary p {
+      color: var(--text-secondary);
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+
+    .summary strong {
+      color: var(--text);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      letter-spacing: -0.3px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--teal);
+      display: inline-block;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 24px 0 10px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 8px 0 16px 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+      padding-left: 4px;
+    }
+
+    li::marker {
+      color: var(--teal);
+    }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    a:hover {
+      border-bottom-color: var(--teal);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--teal-light);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 14px;
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--teal);
+      color: white;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    th:first-child { border-radius: 8px 0 0 0; }
+    th:last-child { border-radius: 0 8px 0 0; }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) td {
+      background: var(--bg);
+    }
+
+    .footer {
+      text-align: center;
+      padding: 40px 24px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hidden { display: none; }
+
+    @media (max-width: 600px) {
+      main { padding: 32px 16px 80px; }
+      h2 { font-size: 18px; }
+      .meta { gap: 12px; }
+      table { font-size: 13px; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="logo">cX</div>
+    <div class="header-text">
+      <h1>convertX</h1>
+      <span id="headerSubtitle">Datenschutzerklärung</span>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="switchLang('de')">DE</button>
+      <button class="lang-btn" onclick="switchLang('en')">EN</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- ═══════════════ DEUTSCH ═══════════════ -->
+  <div id="content-de">
+    <div class="meta">
+      <div class="meta-item"><strong>Stand:</strong> März 2026</div>
+      <div class="meta-item"><strong>App:</strong> convertX</div>
+      <div class="meta-item"><strong>Anbieter:</strong> convertX</div>
+    </div>
+
+    <div class="summary">
+      <p><strong>Kurzfassung:</strong> convertX verarbeitet alle Dateien ausschließlich lokal auf deinem Gerät. Es werden keine Dateien hochgeladen, keine persönlichen Daten erfasst und kein Account benötigt. Die einzige Datenverarbeitung durch Dritte erfolgt über Google AdMob (Werbung) und Google Play Billing (Käufe).</p>
+    </div>
+
+    <section>
+      <h2>1. Verantwortlicher</h2>
+      <p>Verantwortlich im Sinne der Datenschutzgesetze ist:</p>
+      <p>convertX<br>
+      E-Mail: <a href="mailto:anyconvert0@gmail.com">anyconvert0@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. Grundprinzip: Lokale Verarbeitung</h2>
+      <p>convertX ist eine Offline-App. Alle Dateikonvertierungen (Video, Audio, Bilder, Dokumente) werden zu 100 % auf deinem Gerät durchgeführt. Konkret bedeutet das:</p>
+      <ul>
+        <li>Deine Dateien verlassen zu keinem Zeitpunkt dein Gerät.</li>
+        <li>Es gibt keinen Server, auf den Dateien hochgeladen werden.</li>
+        <li>Die App funktioniert vollständig ohne Internetverbindung (außer für Werbung und In-App-Käufe).</li>
+        <li>Wir haben keinen Zugriff auf deine Dateien oder Konvertierungsergebnisse.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Welche Daten werden verarbeitet?</h2>
+
+      <h3>3.1 Daten, die wir NICHT erheben</h3>
+      <ul>
+        <li>Dateiinhalte (Bilder, Videos, Dokumente, Audio)</li>
+        <li>Dateinamen</li>
+        <li>Standortdaten</li>
+        <li>Kontakte, Kalender, Nachrichten</li>
+        <li>Persönliche Identifikationsdaten (Name, E-Mail, Telefon)</li>
+        <li>Nutzungsstatistiken oder Analytics</li>
+      </ul>
+
+      <h3>3.2 Daten, die lokal auf deinem Gerät gespeichert werden</h3>
+      <table>
+        <tr><th>Daten</th><th>Zweck</th><th>Speicherort</th></tr>
+        <tr><td>Konvertierungsverlauf (Dateiname, Format, Datum, Größe)</td><td>Verlaufsanzeige in der App</td><td>Lokale SQLite-Datenbank</td></tr>
+        <tr><td>Einstellungen (Sprache, Theme, Standardqualität)</td><td>App-Konfiguration</td><td>SharedPreferences (lokal)</td></tr>
+        <tr><td>Premium-Status (Kauf-Cache)</td><td>Freischaltung der Premium-Funktionen</td><td>SharedPreferences (lokal)</td></tr>
+      </table>
+      <p>Diese Daten verlassen dein Gerät nicht und werden nicht an uns oder Dritte übermittelt. Du kannst sie jederzeit durch Löschen der App-Daten entfernen.</p>
+
+      <h3>3.3 Daten, die an Dritte übermittelt werden</h3>
+      <table>
+        <tr><th>Dienst</th><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage</th></tr>
+        <tr>
+          <td>Google AdMob</td>
+          <td>Werbe-ID, Gerätetyp, IP-Adresse (gekürzt), Interaktionsdaten</td>
+          <td>Anzeige von Werbung (Free-Tier)</td>
+          <td>Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)</td>
+        </tr>
+        <tr>
+          <td>Google Play Billing</td>
+          <td>Kauftransaktion, Google-Konto-ID</td>
+          <td>Abwicklung des Premium-Kaufs</td>
+          <td>Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Werbung & Einwilligung</h2>
+      <p>Die kostenlose Version von convertX zeigt Werbung über Google AdMob an. Beim ersten Start der App (in der EU/im EWR) wirst du über ein Einwilligungsfenster gefragt, ob du personalisierte Werbung erlauben möchtest.</p>
+      <ul>
+        <li><strong>Wenn du zustimmst:</strong> Google AdMob zeigt Werbung basierend auf deinen Interessen an und verarbeitet dazu deine Werbe-ID.</li>
+        <li><strong>Wenn du ablehnst:</strong> Du siehst nicht-personalisierte Werbung. Es wird keine Werbe-ID verarbeitet.</li>
+        <li><strong>Premium-Nutzer:</strong> Nach dem Kauf der Premium-Version wird keine Werbung angezeigt und keine werbebezogenen Daten verarbeitet.</li>
+      </ul>
+      <p>Du kannst deine Einwilligung jederzeit in den App-Einstellungen widerrufen.</p>
+      <p>Weitere Informationen zur Datenverarbeitung durch Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerklärung</a></p>
+    </section>
+
+    <section>
+      <h2>5. Berechtigungen</h2>
+      <p>convertX benötigt folgende Geräteberechtigungen:</p>
+      <table>
+        <tr><th>Berechtigung</th><th>Zweck</th></tr>
+        <tr><td>Speicherzugriff / Mediendateien</td><td>Lesen von Eingabedateien und Speichern von konvertierten Dateien</td></tr>
+        <tr><td>Internet</td><td>Nur für Werbeanzeigen (AdMob) und In-App-Käufe (Google Play)</td></tr>
+      </table>
+      <p>Die App fordert keine Berechtigungen für Kamera, Mikrofon, Standort, Kontakte oder andere sensible Daten an.</p>
+    </section>
+
+    <section>
+      <h2>6. Metadaten & Privatsphäre</h2>
+      <p>Viele Dateien (insbesondere Bilder und Videos) enthalten Metadaten wie GPS-Koordinaten, Kamerainformationen und Zeitstempel. convertX entfernt standardmäßig GPS-Metadaten aus konvertierten Bildern, um deine Privatsphäre zu schützen. Du kannst dieses Verhalten in den Einstellungen ändern.</p>
+    </section>
+
+    <section>
+      <h2>7. Datensicherheit</h2>
+      <p>Da convertX keine Daten an eigene Server überträgt, bestehen keine serverseitigen Sicherheitsrisiken. Lokale Daten werden durch die Sicherheitsmechanismen deines Android-Geräts geschützt (App-Sandbox, verschlüsselter Speicher). Die App verwendet ausschließlich HTTPS für die Kommunikation mit AdMob und Google Play.</p>
+    </section>
+
+    <section>
+      <h2>8. Deine Rechte (DSGVO)</h2>
+      <p>Da wir keine personenbezogenen Daten erheben oder speichern, sind die meisten Betroffenenrechte bereits systembedingt erfüllt. Du hast dennoch folgende Rechte:</p>
+      <ul>
+        <li><strong>Auskunft:</strong> Du kannst erfragen, ob und welche Daten wir verarbeiten (Antwort: keine).</li>
+        <li><strong>Löschung:</strong> Lokale Daten kannst du jederzeit über die Android-Einstellungen löschen (App-Daten löschen).</li>
+        <li><strong>Widerruf der Werbe-Einwilligung:</strong> Jederzeit in den App-Einstellungen möglich.</li>
+        <li><strong>Beschwerde:</strong> Du hast das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren.</li>
+      </ul>
+      <p>Kontakt für Datenschutzanfragen: <a href="mailto:anyconvert0@gmail.com">anyconvert0@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>9. Kinder</h2>
+      <p>convertX richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine Daten von Kindern. Die App enthält Werbung, die von Google AdMob nach den Richtlinien für nicht auf Kinder ausgerichtete Inhalte ausgeliefert wird.</p>
+    </section>
+
+    <section>
+      <h2>10. Änderungen</h2>
+      <p>Bei wesentlichen Änderungen dieser Datenschutzerklärung wirst du beim nächsten App-Start informiert. Die aktuelle Version ist stets unter dieser Adresse abrufbar.</p>
+    </section>
+
+    <section>
+      <h2>11. Open-Source-Hinweis</h2>
+      <p>convertX verwendet Open-Source-Software, insbesondere FFmpeg (lizenziert unter LGPL v2.1+). Eine vollständige Liste der verwendeten Bibliotheken und deren Lizenzen findest du in der App unter Einstellungen → Lizenzen.</p>
+    </section>
+  </div>
+
+  <!-- ═══════════════ ENGLISH ═══════════════ -->
+  <div id="content-en" class="hidden">
+    <div class="meta">
+      <div class="meta-item"><strong>Last updated:</strong> March 2026</div>
+      <div class="meta-item"><strong>App:</strong> convertX</div>
+      <div class="meta-item"><strong>Provider:</strong> convertX</div>
+    </div>
+
+    <div class="summary">
+      <p><strong>Summary:</strong> convertX processes all files exclusively on your device. No files are uploaded, no personal data is collected, and no account is required. The only third-party data processing occurs through Google AdMob (advertising) and Google Play Billing (purchases).</p>
+    </div>
+
+    <section>
+      <h2>1. Data Controller</h2>
+      <p>The data controller is:</p>
+      <p>convertX<br>
+      Email: <a href="mailto:anyconvert0@gmail.com">anyconvert0@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. Core Principle: Local Processing</h2>
+      <p>convertX is an offline app. All file conversions (video, audio, images, documents) are performed 100% on your device. This means:</p>
+      <ul>
+        <li>Your files never leave your device at any point.</li>
+        <li>There is no server to which files are uploaded.</li>
+        <li>The app works entirely without an internet connection (except for ads and in-app purchases).</li>
+        <li>We have no access to your files or conversion results.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. What Data Is Processed?</h2>
+
+      <h3>3.1 Data we do NOT collect</h3>
+      <ul>
+        <li>File contents (images, videos, documents, audio)</li>
+        <li>File names</li>
+        <li>Location data</li>
+        <li>Contacts, calendar, messages</li>
+        <li>Personal identification data (name, email, phone)</li>
+        <li>Usage statistics or analytics</li>
+      </ul>
+
+      <h3>3.2 Data stored locally on your device</h3>
+      <table>
+        <tr><th>Data</th><th>Purpose</th><th>Storage</th></tr>
+        <tr><td>Conversion history (file name, format, date, size)</td><td>History display in the app</td><td>Local SQLite database</td></tr>
+        <tr><td>Settings (language, theme, default quality)</td><td>App configuration</td><td>SharedPreferences (local)</td></tr>
+        <tr><td>Premium status (purchase cache)</td><td>Unlocking premium features</td><td>SharedPreferences (local)</td></tr>
+      </table>
+      <p>This data does not leave your device and is not transmitted to us or third parties. You can delete it at any time by clearing the app data.</p>
+
+      <h3>3.3 Data shared with third parties</h3>
+      <table>
+        <tr><th>Service</th><th>Data</th><th>Purpose</th><th>Legal Basis</th></tr>
+        <tr>
+          <td>Google AdMob</td>
+          <td>Advertising ID, device type, IP address (truncated), interaction data</td>
+          <td>Displaying ads (free tier)</td>
+          <td>Consent (Art. 6(1)(a) GDPR)</td>
+        </tr>
+        <tr>
+          <td>Google Play Billing</td>
+          <td>Purchase transaction, Google Account ID</td>
+          <td>Processing the premium purchase</td>
+          <td>Contract performance (Art. 6(1)(b) GDPR)</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Advertising & Consent</h2>
+      <p>The free version of convertX displays ads through Google AdMob. On first launch (in the EU/EEA), you will be asked via a consent dialog whether you wish to allow personalized advertising.</p>
+      <ul>
+        <li><strong>If you consent:</strong> Google AdMob shows ads based on your interests and processes your Advertising ID.</li>
+        <li><strong>If you decline:</strong> You will see non-personalized ads. No Advertising ID is processed.</li>
+        <li><strong>Premium users:</strong> After purchasing the premium version, no ads are shown and no ad-related data is processed.</li>
+      </ul>
+      <p>You can withdraw your consent at any time in the app settings.</p>
+      <p>More information on data processing by Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></p>
+    </section>
+
+    <section>
+      <h2>5. Permissions</h2>
+      <p>convertX requires the following device permissions:</p>
+      <table>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+        <tr><td>Storage / Media files</td><td>Reading input files and saving converted files</td></tr>
+        <tr><td>Internet</td><td>Only for ads (AdMob) and in-app purchases (Google Play)</td></tr>
+      </table>
+      <p>The app does not request permissions for camera, microphone, location, contacts, or other sensitive data.</p>
+    </section>
+
+    <section>
+      <h2>6. Metadata & Privacy</h2>
+      <p>Many files (especially images and videos) contain metadata such as GPS coordinates, camera information, and timestamps. convertX removes GPS metadata from converted images by default to protect your privacy. You can change this behavior in the settings.</p>
+    </section>
+
+    <section>
+      <h2>7. Data Security</h2>
+      <p>Since convertX does not transmit data to its own servers, there are no server-side security risks. Local data is protected by your Android device's security mechanisms (app sandbox, encrypted storage). The app exclusively uses HTTPS for communication with AdMob and Google Play.</p>
+    </section>
+
+    <section>
+      <h2>8. Your Rights (GDPR)</h2>
+      <p>Since we do not collect or store personal data, most data subject rights are already fulfilled by design. You nevertheless have the following rights:</p>
+      <ul>
+        <li><strong>Access:</strong> You may ask whether and what data we process (answer: none).</li>
+        <li><strong>Deletion:</strong> You can delete local data at any time via Android settings (clear app data).</li>
+        <li><strong>Withdrawal of ad consent:</strong> Possible at any time in the app settings.</li>
+        <li><strong>Complaint:</strong> You have the right to lodge a complaint with a data protection supervisory authority.</li>
+      </ul>
+      <p>Contact for privacy inquiries: <a href="mailto:anyconvert0@gmail.com">anyconvert0@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>9. Children</h2>
+      <p>convertX is not directed at children under 13. We do not knowingly collect data from children. The app contains advertising delivered by Google AdMob according to policies for non-child-directed content.</p>
+    </section>
+
+    <section>
+      <h2>10. Changes</h2>
+      <p>If material changes are made to this privacy policy, you will be notified on the next app launch. The current version is always available at this address.</p>
+    </section>
+
+    <section>
+      <h2>11. Open-Source Notice</h2>
+      <p>convertX uses open-source software, in particular FFmpeg (licensed under LGPL v2.1+). A complete list of the libraries used and their licenses can be found in the app under Settings → Licenses.</p>
+    </section>
+  </div>
+</main>
+
+<div class="footer">
+  © 2026 convertX
+</div>
+
+<script>
+function switchLang(lang) {
+  const de = document.getElementById('content-de');
+  const en = document.getElementById('content-en');
+  const buttons = document.querySelectorAll('.lang-btn');
+  const subtitle = document.getElementById('headerSubtitle');
+
+  if (lang === 'de') {
+    de.classList.remove('hidden');
+    en.classList.add('hidden');
+    subtitle.textContent = 'Datenschutzerklärung';
+  } else {
+    en.classList.remove('hidden');
+    de.classList.add('hidden');
+    subtitle.textContent = 'Privacy Policy';
+  }
+
+  buttons.forEach(btn => {
+    btn.classList.toggle('active', btn.textContent.trim() === lang.toUpperCase());
+  });
+}
+</script>
+
+</body>
+</html>
